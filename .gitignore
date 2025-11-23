@@ -1,0 +1,7 @@
+# PyTorch model checkpoints
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
